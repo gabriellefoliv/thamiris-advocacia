@@ -22,7 +22,7 @@ export function AboutSection() {
         {/* Imagem */}
         <div className="md:w-1/2 flex justify-center md:justify-end">
           <Image
-            src="/sobreescritorio.jpeg"
+            src="/ThamiAdvocacia.jpeg"
             alt="Advogada digital"
             width={320}
             height={400}
