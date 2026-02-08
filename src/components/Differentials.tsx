@@ -20,7 +20,7 @@ const items = [
 
 export function Differentials() {
   return (
-    <section className="bg-white text-black py-16 px-6 -mt-8">
+    <section className="bg-white text-black py-16 px-6 -mt-17">
       <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-3xl font-semibold mb-12">
           Por que nos escolher?
