@@ -10,12 +10,11 @@ export function AboutSection() {
             Quem somos
           </h2>
           <p className="text-gray-700 leading-relaxed text-base md:text-lg">
-            Com mais de 200 processos judiciais em andamento e já finalizados, 
-            o nosso escritório atua em todo território Brasileiro, tanto de forma presencial 
-            quanto digital, por videoconferência, visando agilizar a resolução processual e garantir 
-            o conforto dos nossos clientes. Com uma trajetória excepcional e atuação em centenas de processos judiciais, 
-            diligências e serviços jurídicos, somos totalmente comprometidos com a transparência e agilidade, utilizando 
-            todos os recursos disponíveis para alcançar o melhor resultado para os nossos clientes.
+            Somos um escritório especializado em Direito Previdenciário, atuando desde 2023 na defesa dos direitos dos segurados e dependentes do INSS.
+          </p>
+          <p className="text-gray-700 leading-relaxed text-base md:text-lg mt-4">
+            Nossa atuação é focada nos benefícios de pensão por morte, auxílio por incapacidade temporária e permanente, auxílio-acidente e salário-maternidade, 
+            oferecendo atendimento técnico, estratégico e humanizado, tanto na esfera administrativa quanto judicial.
           </p>
         </div>
 
