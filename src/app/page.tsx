@@ -1,4 +1,5 @@
 import { AboutSection } from "@/components/AboutSection"
+import { Areas } from "@/components/Areas"
 import { Commitments } from "@/components/Commitments"
 import { Differentials } from "@/components/Differentials"
 import { Footer } from "@/components/Footer"
@@ -16,6 +17,7 @@ export default function Home() {
             <WppButton
                 title="Fale conosco agora"
             />
+            <Areas/>
             <AboutSection/>
             <Commitments/>
             <Footer/>
