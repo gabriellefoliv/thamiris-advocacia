@@ -4,11 +4,13 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu, X } from "lucide-react"; // ícones do lucide
+import { FloatingWhatsApp } from "react-floating-whatsapp";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
+    <>
     <header className="bg-white shadow-md fixed top-0 left-0 w-full z-50">
       <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
         {/* Logo */}
@@ -19,7 +21,7 @@ export function Navbar() {
             width={50}
             height={50}
             className="cursor-pointer"
-          />
+            />
         </Link>
 
         {/* Links desktop */}
@@ -40,7 +42,7 @@ export function Navbar() {
           className="md:hidden text-black"
           onClick={() => setOpen(!open)}
           aria-label="Abrir menu"
-        >
+          >
           {open ? <X size={28} /> : <Menu size={28} />}
         </button>
       </div>
@@ -50,7 +52,7 @@ export function Navbar() {
         className={`fixed top-0 right-0 h-full w-64 bg-white shadow-lg transform ${
           open ? "translate-x-0" : "translate-x-full"
         } transition-transform duration-300 ease-in-out md:hidden z-50`}
-      >
+        >
         <div className="flex justify-end p-4">
           <button onClick={() => setOpen(false)} aria-label="Fechar menu">
             <X size={24} />
@@ -64,5 +66,18 @@ export function Navbar() {
         </nav>
       </div>
     </header>
+    <FloatingWhatsApp 
+          phoneNumber="+5521969727164"
+          accountName="Thamiris Ferreira"
+          avatar="/ThamiAdvocaciaQUADRADO.jpeg"
+          chatMessage="Olá, como posso ajudar você?"
+          statusMessage="Online"
+          placeholder="Digite sua dúvida aqui..."
+          
+          notification={true}
+          notificationSound={true}
+          onSubmit={() => {console.log("MEnsagem enviada!")}}
+    />
+        </>
   );
 }
